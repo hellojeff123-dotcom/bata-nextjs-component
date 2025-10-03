@@ -1,0 +1,11 @@
+.skillsList {
+  padding: 15px;
+  background-color: #f4f4f4;
+  border-radius: 10px;
+  margin-top: 10px;
+}
+
+.skillsList ul {
+  list-style-type: disc;
+  padding-left: 20px;
+}

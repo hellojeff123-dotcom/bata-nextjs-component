@@ -1,0 +1,10 @@
+.footer {
+  background-color: #282c34;
+  color: #ccc;
+  padding: 1rem;
+  text-align: center;
+  font-family: Arial, sans-serif;
+  position: fixed;
+  width: 100%;
+  bottom: 0;
+}
